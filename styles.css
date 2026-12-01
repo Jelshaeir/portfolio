@@ -1,0 +1,342 @@
+
+/*
+    Student Name: Julia Elshaeir
+    File Name: styles.css
+    Current Date: December 1, 2026
+*/
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff5f9;
+    color: #171717;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: #171717;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    color: #f5a9cb;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+    background-color: #292929;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+nav li a:hover,
+nav li a.active {
+    background-color: #f5a9cb;
+    color: #171717;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #fff0f6;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.subtitle {
+    color: #a42d68;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.hero p:not(.subtitle) {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    color: #525252;
+    font-size: 1.1rem;
+}
+
+/* Button */
+.button {
+    display: inline-block;
+    background-color: #171717;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #f5a9cb;
+    color: #171717;
+}
+
+/* Areas of Interest */
+.interests {
+    background-color: #ffffff;
+    padding: 50px 20px;
+}
+
+.interests h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Card Layout */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: #fff5f9;
+    border-top: 4px solid #e88ab5;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.skill-card h3 {
+    color: #a42d68;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #525252;
+}
+
+/* Footer */
+footer {
+    background-color: #171717;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* Keyboard Accessibility */
+a:focus-visible {
+    outline: 3px solid #c43c82;
+    outline-offset: 3px;
+}
+
+/* Tablet Layout */
+@media screen and (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Mobile Layout */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 45px 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero p:not(.subtitle) {
+        font-size: 1rem;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .interests h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Projects Page */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border-top: 5px solid #e88ab5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-category {
+    color: #a42d68;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.project-card h2 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #525252;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+/* Technology Tags */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tags span {
+    background-color: #fff0f6;
+    color: #a42d68;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.project-card .button {
+    margin-top: auto;
+}
+
+/* Responsive Projects Layout */
+@media screen and (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+}
+
+
+/* Contact Page */
+.contact-intro {
+    text-align: center;
+}
+
+.contact-intro p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-card {
+    background-color: #ffffff;
+    border-top: 5px solid #e88ab5;
+    border-radius: 10px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h2 {
+    color: #a42d68;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #525252;
+    margin-bottom: 25px;
+}
+
+/* Responsive Contact Layout */
+@media screen and (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 25px 20px;
+    }
+}
