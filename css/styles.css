@@ -340,3 +340,11 @@ a:focus-visible {
         padding: 25px 20px;
     }
 }
+.about-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+}
