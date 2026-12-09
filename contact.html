@@ -3,7 +3,7 @@
 <!--
     Student Name: Julia Elshaeir
     File Name: contact.html
-    Current Date: December 1, 2026
+    Current Date: December 9, 2026
 -->
 <html lang="en">
 <head>
@@ -72,6 +72,57 @@
 
         </div>
 
+        <!-- Interactive Contact Form -->
+        <section class="content-section">
+
+            <h2>Contact Me</h2>
+
+            <p>Use the form below to explore my interactive contact form. All fields are required.</p>
+
+            <p>This is a demonstration form. Messages are not sent or stored.</p>
+
+            <form id="contactForm" class="contact-form">
+
+                <label for="fullName">Full Name</label>
+                <input type="text"
+                       id="fullName"
+                       name="fullName"
+                       placeholder="Enter your full name"
+                       autocomplete="name"
+                       required>
+
+                <label for="email">Email Address</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email address"
+                       autocomplete="email"
+                       required>
+
+                <label for="subject">Subject</label>
+                <input type="text"
+                       id="subject"
+                       name="subject"
+                       placeholder="Enter your subject"
+                       required>
+
+                <label for="message">Message</label>
+                <textarea id="message"
+                          name="message"
+                          rows="6"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit" class="button">
+                    Submit Message
+                </button>
+
+                <p id="formStatus" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
         <section class="content-section contact-intro">
 
             <h2>Open to Opportunities</h2>
@@ -85,6 +136,24 @@
     <footer>
         <p>&copy; 2026 Julia Elshaeir. All rights reserved.</p>
     </footer>
+
+    <!-- JavaScript Form Interaction -->
+    <script>
+        const contactForm = document.getElementById("contactForm");
+        const formStatus = document.getElementById("formStatus");
+
+        contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const fullName = document.getElementById("fullName").value.trim();
+
+            formStatus.textContent =
+                "Thank you, " + fullName +
+                "! Your form was completed successfully. This is a demonstration; no message was sent.";
+
+            contactForm.reset();
+        });
+    </script>
 
 </body>
 </html>
